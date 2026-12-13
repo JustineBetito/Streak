@@ -1,1 +1,1 @@
-FreeCodeCamp everyday, manual coding no ai, mastering the fundamentals first (otheres are just recap)
+FreeCodeCamp everyday, manual typing no ai, mastering the fundamentals first (otheres are just recap)
