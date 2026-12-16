@@ -8,6 +8,23 @@ h1, h2, p {
                 text-align: center;
             }
 
+h1, h2 {
+    font-family: Impact, serif;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 30px;
+
+}
+
+.established{
+    font-style: italic;
+}
+
 
 .menu {
     width: 80%;
@@ -32,5 +49,10 @@ h1, h2, p {
 
 .item p{
     display: inline-block;
+}
+
+hr {
+    height: 3px;
+    background-color: brown;
 }
         
